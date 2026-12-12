@@ -10,6 +10,7 @@ services:
     labels:
       - "traefik.http.services.rebroidandroid-6po3xn-73-websecure.loadbalancer.server.scheme=https"
       - "traefik.http.services.rebroidandroid-6po3xn-73-websecure.loadbalancer.serversTransport=rebroid-backend@file"
+
   web:
     environment:
       INITIAL_ADMIN_PASSWORD: ${INITIAL_ADMIN_PASSWORD:?Set INITIAL_ADMIN_PASSWORD}
