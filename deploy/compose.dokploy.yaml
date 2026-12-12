@@ -2,3 +2,6 @@ services:
   orchestrator:
     environment:
       REDROID_DEVICES: ${REDROID_DEVICES:?Set REDROID_DEVICES}
+
+  ocr-sidecar:
+    restart: "no"
